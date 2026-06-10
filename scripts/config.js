@@ -1,0 +1,1 @@
+export const API_KEY = "074fee82052e9e8eaf4e1152fc9b4a96";
