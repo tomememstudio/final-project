@@ -27,10 +27,13 @@
             </button>
     
         </div>
-    
+   
         <button id="theme-toggle">
             🌙
         </button>
+        <a href="favorites.html" class="nav-link">
+            Favorites
+        </a>
     
     </header>
     
@@ -44,30 +47,48 @@
             </div>
     
         </section>
+
+        <div id="loading-spinner" class="hidden">
+            <div class="spinner"></div>
+        </div>
     
+        
         <section class="movies-section">
-    
+        
             <h2>Trending Movies</h2>
-    
-            <div id="movie-container">
-            </div>
-    
+        
+            <div id="movie-container"></div>
+        
+            <button id="load-more-btn">
+                Load More
+            </button>
+        
         </section>
     
     </main>
+
+    <div id="movie-modal" class="modal hidden">
     
+        <div class="modal-content">
+    
+            <button id="close-modal">
+                ✖
+            </button>
+    
+            <div id="modal-body">
+            </div>
+    
+        </div>
+    
+    </div>
     <footer>
     
         <p>
             CineVault Movie Discovery App
         </p>
-        <p>
-            © <span id="year"></span> Tom Emem | Nigeria
-        </p>
-        
+        <p> © <span id="year"></span> Tom Emem | Nigeria </p>
         <p id="lastModified"></p>
-
-    
     </footer>
+    
 </body>
 </html>

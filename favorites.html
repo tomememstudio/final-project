@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,31 +12,42 @@
     <link rel="stylesheet" href="styles/animations.css">
     <script type="module" src="scripts/favorites.js"></script>
 </head>
+
 <body>
-    <header>
-    
-        <h1>
-            My Favorites
+    <header class="header">
+        <h1 class="logo">
+            CineVault
+
         </h1>
-    
-        <a href="index.html">
+        <div class="favorites-search">
+        
+            <input type="text" id="favorites-search" placeholder="Search favorites...">
+        
+        </div>
+        
+
+        <button id="theme-toggle">
+            🌙
+        </button>
+
+        <a href="index.html" class="nav-link">
             Home
         </a>
-    
     </header>
-    
+
     <main>
-    
+
         <section>
-    
+
             <h2>Saved Movies</h2>
-    
+
             <div id="favorites-container">
             </div>
-    
+
         </section>
-    
+
     </main>
 
 </body>
+
 </html>

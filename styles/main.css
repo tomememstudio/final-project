@@ -106,3 +106,197 @@ footer {
 
     background-color: #111827;
 }
+.error-message {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+}
+#load-more-btn {
+    display: block;
+    margin: 2rem auto;
+}
+#favorites-container {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(220px, 1fr));
+
+    gap: 1.5rem;
+
+}
+.movie-card img {
+
+    width: 100%;
+
+    height: 330px;
+
+    object-fit: cover;
+
+}
+.nav-link {
+
+    text-decoration: none;
+
+    color: #FFFFFF;
+
+    background-color: #FACC15;
+
+    color: #111827;
+
+    padding: 0.75rem 1rem;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+
+}
+
+.nav-link:hover {
+
+    transform: translateY(-2px);
+
+    opacity: 0.9;
+
+}
+.favorites-search {
+
+    margin-bottom: 2rem;
+
+}
+
+#favorites-search {
+
+    width: 100%;
+
+    max-width: 400px;
+
+    padding: 0.75rem;
+
+    border-radius: 8px;
+
+    border: none;
+
+}
+.modal {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,
+            0,
+            0,
+            0.8);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+
+}
+
+.hidden {
+
+    display: none;
+
+}
+
+.modal-content {
+
+    background: white;
+
+    color: black;
+
+    width: 90%;
+    max-width: 700px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 2rem;
+
+    border-radius: 12px;
+
+    position: relative;
+
+}
+
+.modal-content img {
+
+    width: 100%;
+
+    border-radius: 12px;
+
+    margin-bottom: 1rem;
+
+}
+
+#close-modal {
+
+    position: absolute;
+
+    top: 1rem;
+
+    right: 1rem;
+
+}
+iframe {
+
+    margin-top: 1rem;
+
+    border-radius: 12px;
+
+}
+.light-mode {
+
+    background-color: #FFFFFF;
+
+    color: #111827;
+
+}
+
+.light-mode header {
+
+    background-color: #E5E7EB;
+
+}
+
+.light-mode footer {
+
+    background-color: #E5E7EB;
+
+}
+
+.light-mode .movie-card {
+
+    background-color: #F3F4F6;
+
+    color: #111827;
+
+}
+
+.light-mode .genre-btn {
+
+    background-color: #D1D5DB;
+
+    color: #111827;
+
+}
+
+.light-mode .modal-content {
+
+    background-color: #FFFFFF;
+
+    color: #111827;
+
+}

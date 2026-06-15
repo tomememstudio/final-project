@@ -1,15 +1,91 @@
 .movie-card {
-    transition: transform 0.3s ease;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
 }
 
 .movie-card:hover {
-    transform: translateY(-5px);
+
+    transform:
+        translateY(-8px);
+
+    box-shadow:
+        0 10px 25px rgba(0,
+            0,
+            0,
+            0.4);
+
 }
 
+.movie-card img {
+
+    transition:
+        transform 0.3s ease;
+
+}
+
+.movie-card:hover img {
+
+    transform:
+        scale(1.05);
+
+}
 button {
-    transition: opacity 0.3s ease;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+
 }
 
 button:hover {
-    opacity: 0.85;
+
+    transform:
+        translateY(-2px);
+
+    opacity: 0.9;
+
+}
+#loading-spinner {
+
+    display: flex;
+
+    justify-content: center;
+
+    padding: 2rem;
+
+}
+
+.spinner {
+
+    width: 50px;
+
+    height: 50px;
+
+    border: 5px solid #E5E7EB;
+
+    border-top: 5px solid #FACC15;
+
+    border-radius: 50%;
+
+    animation: spin 1s linear infinite;
+
+}
+
+@keyframes spin {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
 }
